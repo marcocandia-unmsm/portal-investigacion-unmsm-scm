@@ -5,7 +5,8 @@
 class GestorArticulos {
     calcularImpacto(articulo) {
         const citas = articulo.citas || 0;
-        return { titulo: articulo.titulo, impacto: citas, fuente: 'Base' };
+        const percentil = Math.min(100, Math.round(citas / 5));
+        return { titulo: articulo.titulo, impacto: percentil, fuente: 'Scopus' };
     }
 }
 
