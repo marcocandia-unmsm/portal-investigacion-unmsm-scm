@@ -1,0 +1,18 @@
+﻿
+> portal-investigacion-unmsm@1.0.0-rc1 test:cucumber
+> cucumber-js features/**/*.feature
+
+node.exe : This Node.js version (v24.22.1) has not been tested with this version of Cucumber; it should work normally, 
+but please raise an issue if you see anything unexpected.
+En línea: 1 Carácter: 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (This Node.js ve...ing unexpected.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+...................
+
+4 scenarios (4 passed)
+19 steps (19 passed)
+0m00.139s (executing steps: 0m00.013s)
+

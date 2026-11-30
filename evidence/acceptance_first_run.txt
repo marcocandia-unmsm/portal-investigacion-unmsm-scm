@@ -1,0 +1,5 @@
+﻿
+> portal-investigacion-unmsm@1.0.0-rc1 test:acceptance
+> node scripts/run_acceptance_audit.js
+
+
