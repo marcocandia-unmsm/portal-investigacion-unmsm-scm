@@ -1,0 +1,5 @@
+﻿A  evidence/scopus_tests.txt
+UU src/modules/publicaciones/gestor_articulos.js
+M  tests/unit/test_gestor_articulos.test.js
+?? evidence/conflicto_integracion_descarga.txt
+
