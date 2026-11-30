@@ -25,9 +25,9 @@ coverage/
 *.tsbuildinfo
 
 # --- Reportes dinámicos (evidencia auditada se conserva en evidence/) ---
-reports/
-test-results/
-logs/
+/reports/
+/test-results/
+/logs/
 *.log
 
 # --- Preferencias de IDE y sistema operativo ---

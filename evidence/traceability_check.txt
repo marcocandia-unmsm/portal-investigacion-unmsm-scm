@@ -1,0 +1,12 @@
+﻿=== AUDITORIA DE TRAZABILIDAD (Tracker) ===
+Rango auditado: 7915ceb..HEAD
+
+OK | 7235a82 | chore(scm): estandarizar identificacion de CIs y exclusion de artefactos volatiles [US-07]
+OK | 9f376dc | test(investigacion): agregar casos de prueba para validacion RENACYT [US-07]
+OK | 96ac79e | feat(investigacion): implementar servicio de registro con validacion [US-07]
+OK | 7551d35 | test(acceptance): automatizar pruebas de aceptacion de US-07 [US-07]
+
+Total commits auditados: 4
+Commits conformes: 4
+Commits no conformes: 0
+
