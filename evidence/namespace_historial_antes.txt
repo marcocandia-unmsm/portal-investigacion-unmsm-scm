@@ -1,0 +1,2 @@
+﻿96ac79e feat(investigacion): implementar servicio de registro con validacion [US-07]
+

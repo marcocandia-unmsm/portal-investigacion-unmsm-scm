@@ -1,9 +1,9 @@
 /**
  * Perfil del investigador principal del Portal UNMSM.
- * Será renombrado a src/modules/investigador_principal/investigador.js
- * mediante Namespace Versioning en la Práctica 3.
+ * Namespace Versioning: antes src/modules/usuario/perfil.js (PerfilInvestigador).
+ * El historial se conserva con git mv y se audita con git log --follow.
  */
-class PerfilInvestigador {
+class InvestigadorPrincipal {
     constructor(nombre, facultad) {
         this.nombre = nombre;
         this.facultad = facultad;
@@ -18,4 +18,4 @@ class PerfilInvestigador {
     }
 }
 
-module.exports = PerfilInvestigador;
+module.exports = InvestigadorPrincipal;

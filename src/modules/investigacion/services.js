@@ -1,4 +1,4 @@
-const PerfilInvestigador = require('../usuario/perfil');
+const InvestigadorPrincipal = require('../investigador_principal/investigador');
 
 // Criterio de aceptación 1 (US-07): código RENACYT alfanumérico estándar.
 const RENACYT_REGEX = /^[A-Z0-9]{6,20}$/;
@@ -16,7 +16,7 @@ class LineaInvestigacionService {
             throw new Error('RENACYT_INVALIDO: el codigo debe ser alfanumerico (6 a 20 caracteres)');
         }
 
-        const investigador = new PerfilInvestigador('Investigador Principal', facultad);
+        const investigador = new InvestigadorPrincipal('Investigador Principal', facultad);
         const linea = {
             id: `LIN-${Date.now()}-${codigoRenacyt}`,
             titulo,
