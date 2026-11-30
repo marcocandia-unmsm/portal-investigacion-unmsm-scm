@@ -1,0 +1,15 @@
+﻿==================================================
+ AUDITORIA FISICA SCM - PORTAL INVESTIGACION UNMSM
+ Fecha: 2026-11-30T05:56:57Z | Version: v1.0.0-rc1
+ Commit SHA: 2af003eb81339bc90b3646d4bcd02f650f9e544a
+==================================================
+[1/4] Verificando presencia de configuracion base (.env.example)...
+OK: .env.example presente.
+[2/4] Verificando esquemas y migraciones de BD...
+OK: Directorio migrations presente.
+[3/4] Verificando documentacion arquitectonica institucional...
+OK: Documentacion base presente.
+[4/4] Generando inventario criptografico de artefactos (BOM)...
+BOM generado exitosamente en dist/BOM_MANIFEST_v1.0.0.sha256
+Copia auditada en evidence/BOM_MANIFEST_v1.0.0.sha256
+

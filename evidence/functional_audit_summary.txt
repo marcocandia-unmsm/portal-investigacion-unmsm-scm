@@ -1,0 +1,5 @@
+﻿AUDITORIA FUNCIONAL AUTOMATIZADA - release/v1.0.0
+Suite: tests/acceptance (node:test -> JUnit)
+Casos de aceptacion ejecutados: 3
+Fallos: 0
+Resultado: APROBADA
