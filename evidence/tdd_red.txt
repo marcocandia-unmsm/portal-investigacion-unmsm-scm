@@ -1,0 +1,44 @@
+﻿
+> portal-investigacion-unmsm@1.0.0-rc1 test
+> node --test tests/unit/**/*.test.js
+
+node:internal/modules/cjs/loader:1568
+  throw err;
+  ^
+
+Error: Cannot find module '../../src/modules/investigacion/services'
+Require stack:
+- C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\tests\unit\test_linea_investigacion.test.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at Module._load (node:internal/modules/cjs/loader:1341:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1674:12)
+    at require (node:internal/modules/helpers:157:16)
+    at Object.<anonymous> (C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\tests\unit\test_linea_investigacion.test.js:4:39)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\Usuario\\Documents\\Proyecto predeterminado\\portal-investigacion-unmsm-scm\\tests\\unit\\test_linea_investigacion.test.js'
+  ]
+}
+
+Node.js v24.22.1
+Ô£û tests\unit\test_linea_investigacion.test.js (265.6997ms)
+Ôä╣ tests 1
+Ôä╣ suites 0
+Ôä╣ pass 0
+Ôä╣ fail 1
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 303.4437
+
+Ô£û failing tests:
+
+test at tests\unit\test_linea_investigacion.test.js:1:1
+Ô£û tests\unit\test_linea_investigacion.test.js (265.6997ms)
+  'test failed'
+
