@@ -1,0 +1,26 @@
+﻿=== AUDITORIA DE TRAZABILIDAD (Tracker) ===
+Rango auditado: 7915ceb..HEAD
+
+OK | 7235a82 | chore(scm): estandarizar identificacion de CIs y exclusion de artefactos volatiles [US-07]
+OK | 9f376dc | test(investigacion): agregar casos de prueba para validacion RENACYT [US-07]
+OK | 96ac79e | feat(investigacion): implementar servicio de registro con validacion [US-07]
+OK | 7551d35 | test(acceptance): automatizar pruebas de aceptacion de US-07 [US-07]
+OK | 32565bf | docs(scm): publicar reporte del tracker y verificacion de trazabilidad [US-07]
+OK | bb218e5 | merge(scm): integrar registro US-07 a la linea de integracion [US-07]
+OK | a26c1a7 | refactor(arquitectura): renombrar modulo usuario a investigador_principal [US-07]
+OK | 643663f | docs(scm): documentar auditoria de namespace versioning y reversibilidad [US-07]
+OK | 8083f38 | merge(scm): integrar refactoring de namespace versioning [US-07]
+OK | c4daf15 | feat(publicaciones): crear gestor de articulos base para metricas [US-07]
+OK | 1611974 | feat(publicaciones): calcular percentil de impacto Scopus [US-11][US-07]
+OK | 454d2e6 | feat(publicaciones): anadir soporte para cuartiles Web of Science [US-12][US-07]
+OK | 9038cfa | merge(scm): integrar metrica Scopus en la linea de integracion [US-11][US-07]
+OK | fad54d9 | merge: resolver conflicto integrando Scopus y WoS limpiamente [US-11][US-12][US-07]
+OK | 43e6e63 | merge(scm): integrar solucion combinada Scopus y WoS [US-11][US-12][US-07]
+OK | 2af003e | chore(release): anadir script de auditoria fisica y BOM [US-07]
+OK | 3de9886 | chore(release): registrar auditorias funcional y fisica con BOM SHA-256 [US-07]
+OK | 4ac62e6 | chore(release): sincronizar finalizacion de release v1.0.0 [US-07]
+
+Total commits auditados: 18
+Commits conformes: 18
+Commits no conformes: 0
+
