@@ -1,0 +1,28 @@
+﻿7551d35 test(acceptance): automatizar pruebas de aceptacion de US-07 [US-07]
+ evidence/acceptance_first_run.txt                  |    5 +
+ evidence/cucumber_first_run.txt                    |   18 +
+ features/registro_linea_investigacion.feature      |   15 +
+ .../step_definitions/lineaInvestigacionSteps.js    |   61 +
+ features/validacion_coautor.feature                |   20 +
+ package-lock.json                                  | 3450 ++++++++++----------
+ scripts/run_acceptance_audit.js                    |   32 +
+ .../registro_linea_investigacion.test.js           |   56 +
+ 8 files changed, 1932 insertions(+), 1725 deletions(-)
+96ac79e feat(investigacion): implementar servicio de registro con validacion [US-07]
+ evidence/tdd_green.txt                        | 16 ++++++++++
+ evidence/tdd_red.txt                          | 44 +++++++++++++++++++++++++++
+ migrations/001_crear_lineas_investigacion.sql | 11 +++++++
+ src/modules/investigacion/services.js         | 34 +++++++++++++++++++++
+ src/modules/usuario/perfil.js                 | 21 +++++++++++++
+ 5 files changed, 126 insertions(+)
+9f376dc test(investigacion): agregar casos de prueba para validacion RENACYT [US-07]
+ package.json                                | 33 +++++++++--------
+ tests/unit/test_linea_investigacion.test.js | 56 +++++++++++++++++++++++++++++
+ 2 files changed, 75 insertions(+), 14 deletions(-)
+7235a82 chore(scm): estandarizar identificacion de CIs y exclusion de artefactos volatiles [US-07]
+ .env.example          | 15 +++++++++++++++
+ .gitignore            | 37 ++++++++++++++++++++-----------------
+ README.md             | 49 ++++++++++++++++++++++++++++++++++++++++++++++++-
+ docs/SCM_CI_POLICY.md | 17 +++++++++++++++++
+ 4 files changed, 100 insertions(+), 18 deletions(-)
+
