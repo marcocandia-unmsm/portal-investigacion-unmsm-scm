@@ -1,0 +1,2 @@
+﻿a26c1a7 refactor(arquitectura): renombrar modulo usuario a investigador_principal [US-07]
+96ac79e feat(investigacion): implementar servicio de registro con validacion [US-07]

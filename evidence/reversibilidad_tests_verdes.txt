@@ -1,0 +1,16 @@
+﻿
+> portal-investigacion-unmsm@1.0.0-rc1 test:unit
+> node --test tests/unit/**/*.test.js
+
+Ô£ö US-07: acepta un codigo RENACYT alfanumerico estandar (3.4868ms)
+Ô£ö US-07: rechaza codigo RENACYT con caracteres no alfanumericos (1.692ms)
+Ô£ö US-07: persiste la linea en la facultad correspondiente (0.7699ms)
+Ôä╣ tests 3
+Ôä╣ suites 0
+Ôä╣ pass 3
+Ôä╣ fail 0
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 363.2279
+

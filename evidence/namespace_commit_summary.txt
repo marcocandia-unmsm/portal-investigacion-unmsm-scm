@@ -1,0 +1,16 @@
+﻿commit a26c1a73fd5cb055e5b7e8c3f1ea87b59f73705b
+Author: Marco Antonio Candia Quintanilla <mcandia.qsystem@win.pe>
+Date:   Mon Nov 30 00:53:18 2026 -0500
+
+    refactor(arquitectura): renombrar modulo usuario a investigador_principal [US-07]
+
+ evidence/namespace_git_status.txt                        |  5 +++++
+ evidence/namespace_historial_antes.txt                   |  2 ++
+ evidence/refactor_tests_verdes.txt                       | 16 ++++++++++++++++
+ src/modules/investigacion/services.js                    |  4 ++--
+ .../perfil.js => investigador_principal/investigador.js} |  8 ++++----
+ 5 files changed, 29 insertions(+), 6 deletions(-)
+ create mode 100644 evidence/namespace_git_status.txt
+ create mode 100644 evidence/namespace_historial_antes.txt
+ create mode 100644 evidence/refactor_tests_verdes.txt
+ rename src/modules/{usuario/perfil.js => investigador_principal/investigador.js} (60%)

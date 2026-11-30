@@ -1,0 +1,40 @@
+﻿
+> portal-investigacion-unmsm@1.0.0-rc1 test:unit
+> node --test tests/unit/**/*.test.js
+
+Ô£û US-07: acepta un codigo RENACYT alfanumerico estandar (1.5859ms)
+Ô£ö US-07: rechaza codigo RENACYT con caracteres no alfanumericos (0.9856ms)
+Ô£û US-07: persiste la linea en la facultad correspondiente (0.5958ms)
+Ôä╣ tests 3
+Ôä╣ suites 0
+Ôä╣ pass 1
+Ôä╣ fail 2
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 184.9781
+
+Ô£û failing tests:
+
+test at tests\unit\test_linea_investigacion.test.js:23:1
+Ô£û US-07: acepta un codigo RENACYT alfanumerico estandar (1.5859ms)
+  TypeError [Error]: InvestigadorPrincipal is not a constructor
+      at LineaInvestigacionService.registrar (C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\src\modules\investigacion\services.js:19:30)
+      at TestContext.<anonymous> (C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\tests\unit\test_linea_investigacion.test.js:27:28)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+
+test at tests\unit\test_linea_investigacion.test.js:46:1
+Ô£û US-07: persiste la linea en la facultad correspondiente (0.5958ms)
+  TypeError [Error]: InvestigadorPrincipal is not a constructor
+      at LineaInvestigacionService.registrar (C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\src\modules\investigacion\services.js:19:30)
+      at TestContext.<anonymous> (C:\Users\Usuario\Documents\Proyecto predeterminado\portal-investigacion-unmsm-scm\tests\unit\test_linea_investigacion.test.js:50:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+

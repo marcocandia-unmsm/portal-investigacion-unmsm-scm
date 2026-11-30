@@ -1,0 +1,5 @@
+﻿ M src/modules/investigacion/services.js
+RM src/modules/usuario/perfil.js -> src/modules/investigador_principal/investigador.js
+?? evidence/namespace_historial_antes.txt
+?? evidence/refactor_tests_verdes.txt
+
