@@ -5,7 +5,8 @@
 class GestorArticulos {
     calcularImpacto(articulo) {
         const citas = articulo.citas || 0;
-        return { titulo: articulo.titulo, impacto: citas, fuente: 'Base' };
+        const cuartil = citas >= 50 ? 'Q1' : citas >= 20 ? 'Q2' : citas >= 5 ? 'Q3' : 'Q4';
+        return { titulo: articulo.titulo, impacto: citas, cuartilWos: cuartil, fuente: 'Base' };
     }
 }
 
