@@ -1,0 +1,12 @@
+﻿diff --git a/src/modules/investigador_principal/investigador.js b/src/modules/investigador_principal/investigador.js
+index 487b1e1..879bc49 100644
+--- a/src/modules/investigador_principal/investigador.js
++++ b/src/modules/investigador_principal/investigador.js
+@@ -19,3 +19,6 @@ class InvestigadorPrincipal {
+ }
+ 
+ module.exports = InvestigadorPrincipal;
++
++// CODIGO DEFECTUOSO QUE ROMPE TESTS
++module.exports = undefined;
+

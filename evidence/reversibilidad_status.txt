@@ -1,0 +1,5 @@
+﻿?? evidence/namespace_commit_summary.txt
+?? evidence/namespace_follow.txt
+?? evidence/refactor_tests_rojos.txt
+?? evidence/reversibilidad_diff.txt
+
